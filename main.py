@@ -27,6 +27,8 @@ LINE = (
     "do fix the roof. It's fine. It's a skylight now."
 )
 
+# Verified by running main.py: entry.txt holds this 113-character line
+# plus one trailing newline (114 bytes), inside the bounty gate of 1..200.
 MAX_CHARS = 200
 
 
